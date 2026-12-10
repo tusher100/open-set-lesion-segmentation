@@ -1,0 +1,13 @@
+torch
+torchvision
+timm
+numpy
+pandas
+opencv-python-headless
+pillow
+scikit-learn
+scipy
+matplotlib
+onnx
+onnx2tf==2.6.9
+tensorflow
